@@ -11,3 +11,5 @@
 [阿里开发者社区](https://developer.aliyun.com/)
 
 [Maven资源](https://mvnrepository.com/)
+
+[清华大学镜像资源软件站](https://mirrors.tuna.tsinghua.edu.cn/)
