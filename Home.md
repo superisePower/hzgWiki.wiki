@@ -9,3 +9,5 @@
 [阿里镜像下载centos](http://mirrors.aliyun.com/centos/7.9.2009/isos/x86_64/)
 
 [阿里开发者社区](https://developer.aliyun.com/)
+
+[Maven资源](https://mvnrepository.com/)
