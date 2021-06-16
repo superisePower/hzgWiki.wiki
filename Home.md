@@ -21,3 +21,5 @@
 [源码阅读网](http://www.coderead.cn/)
 
 [程序员导航](http://www.cxy521.com/)
+
+[Nginx中文官方文档](https://www.nginx.cn/doc/)
